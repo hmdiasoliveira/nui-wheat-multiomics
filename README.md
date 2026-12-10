@@ -131,11 +131,10 @@ If you use this code, please cite:
 ```bibtex
 @misc{diasdeoliveira2026multiomics,
   author    = {Dias de Oliveira, Heber},
-  title     = {wheat-multiomics-integration: Multi-omics integration of wheat
-               rhizosphere metagenomics, metabolomics and phenomics data},
+  title     = { "nui-wheat-multiomics: Multi-omics integration of wheat rhizosphere metagenomics, metabolomics and phenomics"},
   year      = {2026},
   publisher = {GitHub},
-  url       = {https://github.com/hmdiasoliveira/wheat-multiomics-integration}
+  url       = {"https://github.com/hmdiasoliveira/nui-wheat-multiomics"}
 }
 ```
 
