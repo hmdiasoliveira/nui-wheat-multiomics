@@ -103,6 +103,18 @@ wheat-multiomics-integration/
 
 `00_setup.R` installs any missing packages.
 
+### Installation
+
+```bash
+git clone https://github.com/hmdiasoliveira/nui-wheat-multiomics.git
+cd nui-wheat-multiomics
+Rscript install.R
+```
+
+`install.R` installs all required packages once. `scripts/00_setup.R` holds the
+shared settings (soil fraction, treatments, file names, paths) and is loaded
+automatically by every other script. It also installs any missing packages.
+
 ### Running
 
 1. Put the input tables in `data/raw/` in the format described in
