@@ -45,7 +45,7 @@ i.e., the long-read Nanopore processing pipeline for the same samples.
 |---|---|---|
 | Taxa | Nanopore metagenomics | Genus-level relative abundance |
 | Functions | Nanopore metagenomics | KEGG ortholog (KO) relative abundance |
-| Metabolites | GC-MS / LC-MS | Root metabolite intensities |
+| Metabolites | GC-MS | Root and rhizosphere metabolite data |
 | Phenomics | Multispectral imaging | Plant growth and spectral traits |
 
 ### Workflow
