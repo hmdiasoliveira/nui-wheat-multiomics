@@ -8,11 +8,11 @@ treatments.
 The integration uses multiblock sparse PLS-DA (DIABLO) from
 [mixOmics](http://mixomics.org/). 
 
-<<p align="center">
+<p align="center">
+  <sub><i>Not this DIABLO:
   <img src="https://images.steamusercontent.com/ugc/782995423562557172/FAE087A888C517EEA22341D1B537AA63DD23B175/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false" width="350" alt="Diablo the video game">
   <br>
- 
-  <sub><i>Not this DIABLO. It's this one: <a href="http://mixomics.org/mixdiablo/">Data Integration Analysis for Biomarker discovery using Latent cOmponents</a>.</i></sub> 
+   <sub><i>It's this one: <a href="http://mixomics.org/mixdiablo/">Data Integration Analysis for Biomarker discovery using Latent cOmponents</a>.</i></sub> 
 </p>
 
 It identifies sets of microbial taxa, KEGG
